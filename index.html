@@ -203,7 +203,7 @@ footer ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
 <header>
   <div class="eyebrow">Knowledge base · Riding seasons · 2024–2026</div>
   <h1>The E‑MTB Evolution</h1>
-  <p class="lede">Until recently, David rode acoustic mountain bikes. When his bike was stolen, he took it as a sign that it was time to try something new, and he switched to e‑MTBs. In 2026 he rode more miles and more hours than in any acoustic year, and he climbed far more: 190,240 ft, 83% more than his best acoustic year. And because he no longer comes home exhausted, he now has the energy to train in the gym 3–5 times a week.</p>
+  <p class="lede">Until recently, David rode acoustic mountain bikes. When his bike was stolen, he took it as a sign that it was time to try something new, and he switched to e‑MTBs. In 2026 he rode more miles and more hours than in any acoustic year, and he climbed far more: 199,759 ft, 92% more than his best acoustic year. And because he no longer comes home exhausted, he now has the energy to train in the gym 3–5 times a week.</p>
   <div class="meta">
     <span>David Deuber · Truckee, CA</span>
     <span>Strava season totals, 2024–2026</span>
@@ -300,7 +300,7 @@ footer ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
 <section id="everest">
   <div class="eyebrow">04 · Scale</div>
   <h2>Each season in Everests</h2>
-  <p class="prose">To give a sense of scale, here is each season's climbing counted in Everests, from sea level to the summit (29,032 ft). 2026 adds up to about six and a half.</p>
+  <p class="prose">To give a sense of scale, here is each season's climbing counted in Everests, from sea level to the summit (29,032 ft). 2026 adds up to almost seven.</p>
   <div class="everest" id="ev"></div>
 </section>
 
@@ -370,8 +370,8 @@ footer ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
   <div class="eyebrow">08 · Takeaways</div>
   <h2>What it all means</h2>
   <ol class="points">
-    <li><b>Far more climbing than ever before.</b> 2026 had far more climbing than any acoustic year: <b>190,240 ft</b>, 83% more than the old record of 103,808 ft set in 2025. With the motor, steep climbs are no longer what ends a ride, so he can climb big peaks without wearing out.</li>
-    <li><b>More riding, not less.</b> 2026 came in at 1,401.2 miles and almost 168 hours of riding over 95 rides, his most of any year: about 69% more miles and 54% more hours than his 2024–25 averages of about 829 miles and 109 hours. Rides got longer too, averaging almost 15 miles instead of about 9. The e-bike didn't shorten his rides. It made them longer and steeper, and took him deeper into the Truckee backcountry.</li>
+    <li><b>Far more climbing than ever before.</b> 2026 had far more climbing than any acoustic year: <b>199,759 ft</b>, 92% more than the old record of 103,808 ft set in 2025. With the motor, steep climbs are no longer what ends a ride, so he can climb big peaks without wearing out.</li>
+    <li><b>More riding, not less.</b> 2026 came in at 1,544.5 miles and 181 hours of riding, his most of any year: about 86% more miles and 66% more hours than his 2024–25 averages of about 829 miles and 109 hours. Rides got longer too, averaging 14 miles instead of about 9. The e-bike didn't shorten his rides. It made them longer and steeper, and took him deeper into the Truckee backcountry.</li>
     <li><b>A much bigger map.</b> The e-bike opened up places he would never have reached before, and it made steep, technical climbs a challenge he enjoys, one that uses his whole body, not just his legs.</li>
     <li><b>Energy for life off the bike.</b> On the acoustic bike, riding used up all his energy. Now there's enough left for the gym 3–5 times a week, building the balance, strength and long-term health that riding alone doesn't.</li>
     <li><b>A setback that turned into an upgrade.</b> The stolen bike came just as acoustic riding had started to feel like a grind. Switching to e-MTBs put the fun back in climbing, and it led to his best climbing year, regular riding all season, more time deep in the backcountry and a regular gym routine.</li>
@@ -396,7 +396,7 @@ footer ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
   const YEARS = [
     { y: 2024, setup: "Acoustic", acts: 86,  dist: 784.4,  elev: 78673,  time: H(103, 14) },
     { y: 2025, setup: "Acoustic", acts: 92,  dist: 874.3,  elev: 103808, time: H(114, 41) },
-    { y: 2026, setup: "E-MTB (Kenevo SL)", acts: 95,  dist: 1401.2, elev: 190240, time: H(167, 52), ebike: true },
+    { y: 2026, setup: "E-MTB (Kenevo SL)", acts: 110, dist: 1544.5, elev: 199759, time: H(181, 0), ebike: true },
   ];
   YEARS.forEach(d => {
     d.ftmi = d.elev / d.dist; d.fthr = d.elev / d.time; d.ftride = d.elev / d.acts;
@@ -410,12 +410,12 @@ footer ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
 
   const METRICS = {
     elev:   { label: "Elevation gain", title: "Elevation gain by season", unit: "ft", fmt: n => fmtInt(n) + " ft", short: n => compact(n), sub: "Total feet climbed. This is where the e-bike made the biggest difference." },
-    dist:   { label: "Distance", title: "Distance by season", unit: "mi", fmt: n => fmt1(n) + " mi", short: n => fmtInt(n), sub: "Total miles. 2026 is his biggest year, about 69% above the 2024–25 average." },
-    time:   { label: "Saddle time", title: "Saddle time by season", unit: "h", fmt: fmtTime, short: n => Math.round(n) + "h", sub: "Total moving time. 2026 is his biggest year, about 54% above the 2024–25 average." },
+    dist:   { label: "Distance", title: "Distance by season", unit: "mi", fmt: n => fmt1(n) + " mi", short: n => fmtInt(n), sub: "Total miles. 2026 is his biggest year, about 85% above the 2024–25 average." },
+    time:   { label: "Saddle time", title: "Saddle time by season", unit: "h", fmt: fmtTime, short: n => Math.round(n) + "h", sub: "Total moving time. 2026 is his biggest year, about 65% above the 2024–25 average." },
     acts:   { label: "Activities", title: "Activities by season", unit: "", fmt: n => fmtInt(n) + " rides", short: n => fmtInt(n), sub: "Number of rides logged. 2026 had more rides than either acoustic year, and bigger ones." },
     ftmi:   { label: "Climb per mile", title: "Climbing per mile", unit: "ft/mi", fmt: n => fmtInt(n) + " ft/mi", short: n => fmtInt(n), sub: "Feet climbed for each mile ridden: how steep the riding was overall." },
-    fthr:   { label: "Climb per hour", title: "Climbing per hour of riding", unit: "ft/hr", fmt: n => fmtInt(n) + " ft/hr", short: n => fmtInt(n), sub: "Feet climbed per hour of saddle time. The motor raised this by about 35%." },
-    ftride: { label: "Climb per ride", title: "Climbing per ride", unit: "ft", fmt: n => fmtInt(n) + " ft", short: n => fmtInt(n), sub: "Average climbing in a single ride. In 2026 the average ride climbed about 2,000 ft." },
+    fthr:   { label: "Climb per hour", title: "Climbing per hour of riding", unit: "ft/hr", fmt: n => fmtInt(n) + " ft/hr", short: n => fmtInt(n), sub: "Feet climbed per hour of saddle time. The motor raised this by about 30%." },
+    ftride: { label: "Climb per ride", title: "Climbing per ride", unit: "ft", fmt: n => fmtInt(n) + " ft", short: n => fmtInt(n), sub: "Average climbing in a single ride. In 2026 the average ride climbed about 1,800 ft." },
     miride: { label: "Miles per ride", title: "Miles per ride", unit: "mi", fmt: n => fmt1(n) + " mi", short: n => fmt1(n), sub: "Average ride length in miles." },
     mph:    { label: "Avg speed", title: "Average moving speed", unit: "mph", fmt: n => fmt1(n) + " mph", short: n => fmt1(n), sub: "Distance divided by saddle time. Despite the extra climbing, 2026 was a little faster than the acoustic years." },
   };
